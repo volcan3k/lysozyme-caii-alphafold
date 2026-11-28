@@ -1,0 +1,15 @@
+Description,Scientific Name,Max Score,Total Score,Query Cover,E value,Per. ident,Acc. Len,Accession  
+RecName: Full=Carbonic anhydrase 2; AltName: Full=Carbonate dehydratase II; AltName: Full=Carbonic anhydrase C; Short=CAC; AltName: Full=Carbonic anhydrase II; Short=CA-II; AltName: Full=Cyanamide hydratase CA2 [Homo sapiens],Homo sapiens,536,536,100%,0,100,260,P00918.2
+RecName: Full=Carbonic anhydrase 2; AltName: Full=Carbonate dehydratase II; AltName: Full=Carbonic anhydrase II; Short=CA-II; AltName: Full=Cyanamide hydratase CA2 [Oryctolagus cuniculus],Oryctolagus cuniculus,470,470,100%,3.00E-169,85.71,260,P00919.3
+RecName: Full=Carbonic anhydrase 2; AltName: Full=Carbonate dehydratase II; AltName: Full=Carbonic anhydrase II; Short=CA-II; AltName: Full=Cyanamide hydratase CA2 [Mus musculus],Mus musculus,447,447,100%,4.00E-160,81.15,260,P00920.4
+RecName: Full=Carbonic anhydrase 2; AltName: Full=Carbonate dehydratase II; AltName: Full=Carbonic anhydrase II; Short=CA-II; AltName: Full=Cyanamide hydratase CA2 [Bos taurus],Bos taurus,444,444,99%,1.00E-158,80.93,260,P00921.3
+RecName: Full=Carbonic anhydrase 2; AltName: Full=Carbonate dehydratase II; AltName: Full=Carbonic anhydrase II; Short=CA-II; AltName: Full=Cyanamide hydratase CA2 [Rattus norvegicus],Rattus norvegicus,442,442,100%,3.00E-158,80.77,260,P27139.2
+RecName: Full=Carbonic anhydrase 2; AltName: Full=Carbonate dehydratase II; AltName: Full=Carbonic anhydrase II; Short=CA-II; AltName: Full=Cyanamide hydratase CA2 [Ovis aries],Ovis aries,440,440,99%,3.00E-157,79.77,260,P00922.2
+RecName: Full=Carbonic anhydrase 2; AltName: Full=Carbonate dehydratase II; AltName: Full=Carbonic anhydrase II; Short=CA-II; AltName: Full=Cyanamide hydratase CA2 [Gallus gallus],Gallus gallus,402,402,100%,3.00E-142,70.77,260,P07630.3
+RecName: Full=Carbonic anhydrase 2; AltName: Full=Carbonate dehydratase II; AltName: Full=Carbonic anhydrase II; Short=CA-II [Pseudaspius hakonensis],Pseudaspius hakonensis,360,360,100%,8.00E-126,64.23,260,Q8UWA5.3
+RecName: Full=Carbonic anhydrase; AltName: Full=Carbonate dehydratase [Danio rerio],Danio rerio,351,351,100%,5.00E-122,63.46,260,Q92051.2
+RecName: Full=Carbonic anhydrase 1; AltName: Full=Carbonate dehydratase I; AltName: Full=Carbonic anhydrase I; Short=CA-I; AltName: Full=Ice-CA [Chionodraco hamatus],Chionodraco hamatus,342,342,100%,1.00E-118,62.16,259,P83299.1
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+"		",,,,,,,,

@@ -1,0 +1,15 @@
+Description,Scientific Name,Max Score,Total Score,Query Cover,E value,Per. ident,Acc. Len,Accession  
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Homo sapiens]",Homo sapiens,270,270,100%,3.00E-94,100,148,P61626.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Gorilla gorilla gorilla]",Gorilla gorilla gorilla,270,270,100%,4.00E-94,100,148,P79179.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Pongo pygmaeus]",Pongo pygmaeus,269,269,100%,1.00E-93,99.23,148,P79239.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Hylobates lar]",Hylobates lar,266,266,100%,2.00E-92,96.92,148,P79180.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Chlorocebus aethiops]",Chlorocebus aethiops,252,252,100%,8.00E-87,90,148,P61633.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Macaca mulatta]",Macaca mulatta,248,248,100%,3.00E-85,88.46,148,P30201.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Miopithecus talapoin]",Miopithecus talapoin,248,248,100%,3.00E-85,88.46,148,P79806.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Papio anubis]",Papio anubis,248,248,100%,4.00E-85,88.46,148,P61629.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Nasalis larvatus]",Nasalis larvatus,247,247,100%,6.00E-85,86.92,148,P79811.1
+"RecName: Full=Lysozyme C; AltName: Full=1,4-beta-N-acetylmuramidase C; Flags: Precursor [Semnopithecus entellus]",Semnopithecus entellus,246,246,100%,9.00E-85,86.15,148,P67977.1
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+"		",,,,,,,,

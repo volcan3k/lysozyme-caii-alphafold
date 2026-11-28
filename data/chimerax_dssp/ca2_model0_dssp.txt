@@ -1,0 +1,286 @@
+Helix Summary
+PRO /A:13 -> LYS /A:18
+PRO /A:21 -> LYS /A:24
+THR /A:125 -> TYR /A:127
+PHE /A:130 -> LYS /A:132
+ALA /A:133 -> GLN /A:135
+PRO /A:154 -> LEU /A:156
+VAL /A:160 -> ILE /A:166
+PRO /A:180 -> LEU /A:183
+SER /A:219 -> LYS /A:224
+PHE /A:225 -> LYS /A:227
+
+Ladder Summary
+LEU /A:47 -> SER /A:50 antiparallel VAL /A:78 -> GLY /A:81
+ARG /A:58 -> LEU /A:60 antiparallel SER /A:172 -> ASP /A:174
+ASN /A:67 -> GLU /A:69 antiparallel GLN /A:92 -> HIS /A:94
+VAL /A:78 -> LYS /A:80 antiparallel THR /A:87 -> ARG /A:89
+ALA /A:116 -> TRP /A:123 antiparallel LEU /A:140 -> LEU /A:147
+LEU /A:140 -> GLY /A:144 parallel VAL /A:206 -> VAL /A:210
+LEU /A:147 -> VAL /A:149 parallel ILE /A:215 -> VAL /A:217
+TYR /A:190 -> GLY /A:195 antiparallel VAL /A:206 -> LEU /A:211
+SER /A:56 -> ASN /A:61 antiparallel PHE /A:66 -> PHE /A:70
+TYR /A:88 -> TRP /A:97 antiparallel ALA /A:116 -> ASN /A:124
+
+Residue Summary
+
+MET /A:1            
+SER /A:2            
+HIS /A:3            
+HIS /A:4            
+TRP /A:5            
+GLY /A:6            
+TYR /A:7            
+GLY /A:8     >      
+LYS /A:9     4      
+HIS /A:10     4      
+ASN /A:11     4      
+GLY /A:12   > X      
+PRO /A:13 G > 4      
+GLU /A:14 G 3 4      
+HIS /A:15 G X >      
+TRP /A:16 G X X      
+HIS /A:17 G 3 4      
+LYS /A:18 G < 4      
+ASP /A:19 H < <      
+PHE /A:20   > <      
+PRO /A:21 G >        
+ILE /A:22 G >        
+ALA /A:23 G <        
+LYS /A:24 G <        
+GLY /A:25   <        
+GLU /A:26            
+ARG /A:27            
+GLN /A:28            
+SER /A:29            
+PRO /A:30            
+VAL /A:31            
+ASP /A:32 E       p  
+ILE /A:33 E       p  
+ASP /A:34   > >      
+THR /A:35   3 4      
+HIS /A:36   3 4      
+THR /A:37   < 4      
+ALA /A:38     <      
+LYS /A:39 E       p  
+TYR /A:40 E       p  
+ASP /A:41   >        
+PRO /A:42   3        
+SER /A:43   3        
+LEU /A:44   <        
+LYS /A:45            
+PRO /A:46            
+LEU /A:47 E       A A
+SER /A:48 E       A A
+VAL /A:49 E       A A
+SER /A:50 E       A A
+TYR /A:51   >        
+ASP /A:52   3        
+GLN /A:53   3        
+ALA /A:54   <        
+THR /A:55            
+SER /A:56 E       A A
+LEU /A:57           A
+ARG /A:58 E       A A
+ILE /A:59 E       A A
+LEU /A:60 E       A A
+ASN /A:61 E       A A
+ASN /A:62            
+GLY /A:63            
+HIS /A:64            
+ALA /A:65            
+PHE /A:66 E       A A
+ASN /A:67 E       A A
+VAL /A:68 E       A A
+GLU /A:69 E       A A
+PHE /A:70 E       A A
+ASP /A:71            
+ASP /A:72            
+SER /A:73            
+GLN /A:74            
+ASP /A:75            
+LYS /A:76            
+ALA /A:77            
+VAL /A:78 E       A A
+LEU /A:79 E       A A
+LYS /A:80 E       A A
+GLY /A:81 E >     A A
+GLY /A:82   3        
+PRO /A:83   3        
+LEU /A:84   <        
+ASP /A:85            
+GLY /A:86            
+THR /A:87 E       A A
+TYR /A:88 E       A A
+ARG /A:89 E       A A
+LEU /A:90 E       A A
+ILE /A:91           A
+GLN /A:92 E       A A
+PHE /A:93 E       A A
+HIS /A:94 E       A A
+PHE /A:95 E       A A
+HIS /A:96 E       A A
+TRP /A:97 E       A A
+GLY /A:98            
+SER /A:99            
+LEU /A:100   >        
+ASP /A:101   3        
+GLY /A:102   3        
+GLN /A:103   <        
+GLY /A:104            
+SER /A:105            
+GLU /A:106            
+HIS /A:107            
+THR /A:108 E       p  
+VAL /A:109 E >     +  
+ASP /A:110   3        
+LYS /A:111   3        
+LYS /A:112 E <     A  
+LYS /A:113            
+TYR /A:114            
+ALA /A:115            
+ALA /A:116 E       A A
+GLU /A:117 E       A A
+LEU /A:118 E       A A
+HIS /A:119 E       A A
+LEU /A:120 E       A A
+VAL /A:121 E       A A
+HIS /A:122 E       A A
+TRP /A:123 E       A A
+ASN /A:124 E >     A A
+THR /A:125 G >        
+LYS /A:126 G 3        
+TYR /A:127 G <        
+GLY /A:128   <        
+ASP /A:129     >      
+PHE /A:130 H   >      
+GLY /A:131 H   4      
+LYS /A:132 H > 4      
+ALA /A:133 G > <      
+VAL /A:134 G 3 <      
+GLN /A:135 G <        
+GLN /A:136   X        
+PRO /A:137   3        
+ASP /A:138   3        
+GLY /A:139   <        
+LEU /A:140 E       + A
+ALA /A:141 E       + A
+VAL /A:142 E       + A
+LEU /A:143 E       + A
+GLY /A:144 E       + A
+ILE /A:145 E       A A
+PHE /A:146 E       A A
+LEU /A:147 E       + A
+LYS /A:148 E       p A
+VAL /A:149 E       p A
+GLY /A:150            
+SER /A:151            
+ALA /A:152            
+LYS /A:153   > >      
+PRO /A:154 G > 4      
+GLY /A:155 G 3 4      
+LEU /A:156 G X >      
+GLN /A:157 H < X      
+LYS /A:158 H 3 >      
+VAL /A:159 H X >      
+VAL /A:160 G > <      
+ASP /A:161 G 3 <      
+VAL /A:162 G X <      
+LEU /A:163 G X <      
+ASP /A:164 G >        
+SER /A:165 G <        
+ILE /A:166 G <        
+LYS /A:167   <        
+THR /A:168   >        
+LYS /A:169 E 3     p  
+GLY /A:170   3        
+LYS /A:171   <        
+SER /A:172 E       A A
+ALA /A:173 E       A A
+ASP /A:174 E       A A
+PHE /A:175            
+THR /A:176            
+ASN /A:177            
+PHE /A:178            
+ASP /A:179   >        
+PRO /A:180 G >        
+ARG /A:181 G >        
+GLY /A:182 G <        
+LEU /A:183 G <        
+LEU /A:184   <        
+PRO /A:185            
+GLU /A:186            
+SER /A:187            
+LEU /A:188            
+ASP /A:189            
+TYR /A:190 E       A A
+TRP /A:191 E       A A
+THR /A:192 E       A A
+TYR /A:193 E       A A
+PRO /A:194 E       A A
+GLY /A:195 E       A A
+SER /A:196            
+LEU /A:197            
+THR /A:198            
+THR /A:199   >        
+PRO /A:200   3        
+PRO /A:201   3        
+LEU /A:202   <        
+LEU /A:203            
+GLU /A:204            
+CYS /A:205            
+VAL /A:206 E       + A
+THR /A:207 E       + A
+TRP /A:208 E       + A
+ILE /A:209 E       + A
+VAL /A:210 E       + A
+LEU /A:211 E       A A
+LYS /A:212            
+GLU /A:213            
+PRO /A:214            
+ILE /A:215 E       p A
+SER /A:216 E       p A
+VAL /A:217 E       p A
+SER /A:218     >      
+SER /A:219 H   >      
+GLU /A:220 H   >      
+GLN /A:221 H   >      
+VAL /A:222 H   X      
+LEU /A:223 H   <      
+LYS /A:224 H > <      
+PHE /A:225 G > <      
+ARG /A:226 G 3 <      
+LYS /A:227 G <        
+LEU /A:228   <        
+ASN /A:229 E       A  
+PHE /A:230            
+ASN /A:231            
+GLY /A:232 E >     p  
+GLU /A:233   3        
+GLY /A:234   3        
+GLU /A:235   <        
+PRO /A:236            
+GLU /A:237            
+GLU /A:238            
+LEU /A:239 E       A  
+MET /A:240            
+VAL /A:241            
+ASP /A:242            
+ASN /A:243            
+TRP /A:244            
+ARG /A:245            
+PRO /A:246            
+ALA /A:247            
+GLN /A:248            
+PRO /A:249            
+LEU /A:250            
+LYS /A:251            
+ASN /A:252            
+ARG /A:253            
+GLN /A:254            
+ILE /A:255            
+LYS /A:256 E       +  
+ALA /A:257 E       +  
+SER /A:258            
+PHE /A:259            
+LYS /A:260           

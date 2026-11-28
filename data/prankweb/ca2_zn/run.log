@@ -1,0 +1,48 @@
+[INFO] Console - predicting pockets for proteins from dataset [structure.pdb]
+[INFO] PredictPocketsRoutine - outdir: /data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-output
+[INFO] Model - Loading model from directory (v3 format): /opt/p2rank/models/conservation_hmm
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, conservation, atom_table]
+[INFO] Dataset - processing dataset [structure.pdb] using 1 thread
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [structure.pdb] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [structure.pdb] (1/1)
+[INFO] Protein - loading protein [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-input/structure.pdb]
+[INFO] PdbUtils - loading file [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-input/structure.pdb]
+[INFO] Struct - all groups in chain A: 260
+[INFO] Struct - all groups in chain A: 260
+[INFO] Struct - 260 groups in chain A
+[INFO] Protein - structure atoms: 2074
+[INFO] Protein - protein   atoms: 2044
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, conservation, atom_table]
+[INFO] Protein - SAS points: 3818
+[INFO] Protein - exposed protein atoms: 1259 of 2044
+[INFO] Protein - Loading conservation scores for [structure.pdb]
+[INFO] ConservationLoader - Conservation lookup dirs: [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-input]
+[INFO] ConservationLoader - Looking for conservation in dirs [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-input]
+[INFO] ConservationLoader - Conservation file for [baseName:structure chain:A] found: [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-input/structureA.hom]
+[INFO] ConservationScore - Loading conservation scores from file [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-input/structureA.hom]
+[INFO] ConservationScore - Matching pdb chain A (n=260) with score chain (n=260)
+[INFO] ConservationScore - chain A in structure: MSHHWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASFK
+[INFO] ConservationScore - chain A in scoreFile: MSHHWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASFK
+[INFO] ConservationScore - masked chain A in structure: MSHHWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASFK
+[INFO] ConservationScore - masked chain A in scoreFile: MSHHWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASFK
+[INFO] ConservationScore - Exact score sequence match
+[INFO] SLinkClusterer - clustering [40] elements
+[INFO] SLinkClusterer - clusters: [id:2( 3 ), id:39( 37 )]
+[INFO] SLinkClusterer - clusters together: 40 / 40
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 3818
+[INFO] PocketPredictor - LIGANDABLE POINTS: 40
+[INFO] PocketPredictor - CLUSTERS: 2
+[INFO] PocketPredictor - FILTERED CLUSTERS: 2
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  30   points:  37   score:   17.8
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  16   points:   3   score:    1.4
+[INFO] PredictionVisualizer - copying [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-input/structure.pdb] to [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-output/visualizations/data/structure.pdb]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 2.730 seconds
+[INFO] Console - results saved to directory [/data/prankweb/predictions/v4-user-upload/2026-11-24-11-59-35-530C25E0-6112-4700-87B3-0AEA10B0556B/working/p2rank-output]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 3.928 seconds.
